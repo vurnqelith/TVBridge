@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Internal cache for wirelessly uploaded APKs and synthesized banners -->
+    <cache-path
+        name="internal_cache"
+        path="." />
+    <files-path
+        name="internal_files"
+        path="." />
+    <files-path
+        name="sideload_apks"
+        path="apks/" />
+
+    <!-- App-specific external storage -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+    <external-files-path
+        name="external_files"
+        path="." />
+
+    <!-- Shared external storage (Downloads, local APKs) -->
+    <external-path
+        name="external_storage"
+        path="." />
+
+    <!-- Root path fallback for mounted USB OTG drives (/storage/XXXX-XXXX/...) -->
+    <root-path
+        name="usb_otg_storage"
+        path="/storage/" />
+</paths>

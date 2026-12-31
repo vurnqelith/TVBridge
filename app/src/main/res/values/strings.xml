@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVBridge</string>
+    <string name="accessibility_service_label">TVBridge Virtual Mouse &amp; Key Bridge</string>
+    <string name="accessibility_service_description">Enables remote-controlled virtual mouse cursor, D-Pad key interception, touch tap/long-press, swipe scrolling, and pinch-to-zoom gestures for mobile apps running on Android TV.</string>
+    <string name="notification_channel_bridge_name">TVBridge Runtime Bridge</string>
+    <string name="notification_channel_bridge_desc">Keeps orientation locking, pillarbox framing, and remote cursor bridging active while using mobile apps on TV.</string>
+    <string name="notification_bridge_title">TVBridge Active</string>
+    <string name="notification_bridge_stop">Stop Bridge</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tvbridge_bg">#FF090D16</color>
+    <color name="tvbridge_surface">#FF131B2E</color>
+    <color name="tvbridge_primary">#FF00E5FF</color>
+    <color name="tvbridge_secondary">#FF7C4DFF</color>
+    <color name="tvbridge_accent_green">#FF00E676</color>
+    <color name="tvbridge_accent_amber">#FFFFB300</color>
+    <color name="tvbridge_accent_red">#FFFF5252</color>
+    <color name="tvbridge_text_primary">#FFF3F7FF</color>
+    <color name="tvbridge_text_secondary">#FF99A7C2</color>
+    <color name="oled_black">#FF000000</color>
+</resources>

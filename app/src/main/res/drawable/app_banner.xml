@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep dark gradient backdrop -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="#121B36"
+                android:startColor="#070B14"
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="180" />
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle glow orb right -->
+    <path android:pathData="M245,90m-110,0a110,110 0,1 1,220 0a110,110 0,1 1,-220 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="245"
+                android:centerY="90"
+                android:gradientRadius="110"
+                android:startColor="#4000E5FF"
+                android:endColor="#0000E5FF"
+                android:type="radial" />
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle glow orb left -->
+    <path android:pathData="M65,130m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="65"
+                android:centerY="130"
+                android:gradientRadius="95"
+                android:startColor="#387C4DFF"
+                android:endColor="#007C4DFF"
+                android:type="radial" />
+        </aapt:attr>
+    </path>
+
+    <!-- Accent top border line -->
+    <path
+        android:fillColor="#5500E5FF"
+        android:pathData="M0,0h320v3h-320z" />
+
+    <!-- Stylized TV Frame icon (left) -->
+    <path
+        android:fillColor="#1A2644"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.5"
+        android:pathData="M56,50h88a8,8 0,0 1,8 8v54a8,8 0,0 1,-8 8h-88a8,8 0,0 1,-8 -8v-54a8,8 0,0 1,8 -8z" />
+    <!-- TV Stand -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M96,120h8v10h-8zM78,130h44a2,2 0,0 1,0 4h-44a2,2 0,0 1,0 -4z" />
+
+    <!-- Bridge Phone inside TV Frame -->
+    <path
+        android:fillColor="#0D1426"
+        android:strokeColor="#7C4DFF"
+        android:strokeWidth="2.5"
+        android:pathData="M86,62h28a4,4 0,0 1,4 4v38a4,4 0,0 1,-4 4h-28a4,4 0,0 1,-4 -4v-38a4,4 0,0 1,4 -4z" />
+
+    <!-- Pointer cursor icon -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M110,88l16,7l-7,2.5l-2.5,7z" />
+
+    <!-- Geometric Bridge Arc connecting Phone & TV -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M168,88 Q182,66 196,88" />
+    <path
+        android:strokeColor="#7C4DFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M172,96 Q182,78 192,96" />
+
+    <!-- Bold stylized "TV" block mark (right) -->
+    <!-- T -->
+    <path
+        android:fillColor="#F3F7FF"
+        android:pathData="M208,68h32v8h-12v34h-8v-34h-12z" />
+    <!-- V -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M244,68h9l8,28l8,-28h9l-13,42h-8z" />
+    <!-- Bottom accent bar under TV mark -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M208,118h70v4h-70z" />
+    <!-- Small bridge nodes -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M214,129m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M226,129m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M238,129m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>

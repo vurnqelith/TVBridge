@@ -1,0 +1,51 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+app/build/
+
+# Gradle files
+.gradle/
+build/
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing / secrets
+*.jks
+*.keystore
+keystore.properties
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log
+
+# Home directory dotfiles (if repo initialized in $HOME)
+/.android/
+/.bash_logout
+/.bashrc
+/.gitconfig
+/.gemini/
+/.gradle/
+/.local/
+/.profile
