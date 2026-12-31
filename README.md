@@ -2,6 +2,11 @@
 
 **TVBridge** is a production-ready Android TV compatibility launcher and runtime bridge built in Kotlin & Jetpack Compose for TV. It lets you **discover, sideload, orient, and control standard Android mobile (phone/tablet) apps** on any **Android TV or Google TV** device (**Android 8.0 Oreo / API 26 through Android 14+ / API 34+**).
 
+## Download APK
+
+- **Latest Release (direct `.apk` download):** [TVBridge Releases](https://github.com/vurnqelith/TVBridge/releases/latest)
+- **CI Build Artifacts:** [GitHub Actions](https://github.com/vurnqelith/TVBridge/actions)
+
 ---
 
 ## Key Features
